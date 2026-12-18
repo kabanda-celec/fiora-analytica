@@ -1,0 +1,41 @@
+name: Specification proposal
+ description: Propose a change to the Fiora Analytica specification.
+title: "[Spec]: "
+labels: ["specification"]
+body:
+  - type: markdown
+    attributes:
+      value: "Use this form for changes to proposed or future normative behavior. Open discussion does not make a proposal normative."
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation and use cases
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed normative text or behavior
+      description: Clearly identify MUST/SHOULD/MAY requirements and their scope, if applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility and migration impact
+    validations:
+      required: true
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Privacy and security impact
+    validations:
+      required: true
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Implementation and conformance evidence

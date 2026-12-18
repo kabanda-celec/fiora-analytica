@@ -1,0 +1,38 @@
+name: Bug report
+description: Report a reproducible problem in project code or documentation.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please do not include credentials, personal information, or real analytics payloads. Report security issues privately using SECURITY.md."
+  - type: input
+    id: component
+    attributes:
+      label: Component
+      description: Which file, schema, implementation, or document is affected?
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+      description: Use synthetic data and include the smallest reproducible example.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
