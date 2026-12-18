@@ -21,6 +21,8 @@ Analytics systems often use incompatible event models, naming conventions, schem
 
 ## Project map
 
+- [`apps/strata-ui/`](apps/strata-ui/) — Fiora Strata browser-based analytics workbench.
+- [`services/strata-api/`](services/strata-api/) — local-first API, DuckDB catalog, and simulation engine.
 - [`spec/`](spec/README.md) — proposed specification structure and status model.
 - [`architecture/`](architecture/README.md) — design constraints and architecture notes.
 - [`schemas/`](schemas/README.md) — machine-readable schemas, when adopted.
@@ -29,6 +31,12 @@ Analytics systems often use incompatible event models, naming conventions, schem
 - [`conformance/`](conformance/README.md) — future validation suites.
 - [`examples/`](examples/README.md) — illustrative usage and sample data.
 - [`docs/`](docs/README.md) — user and contributor documentation.
+
+## Fiora Strata prototype
+
+Fiora Strata is an early analytics IDE experiment in this repository. It currently provides a browser workspace for local CSV, JSON, JSONL, and Parquet files; read-only DuckDB SQL; a metadata catalog with heuristic join candidates; basic charts; Monte Carlo scenarios; and an optional OpenAI-compatible model endpoint.
+
+The prototype is not a production database, BI platform, or general-purpose code execution environment. Its data model and APIs are not yet standardized. See [`apps/strata-ui/README.md`](apps/strata-ui/README.md) for local setup and current limitations.
 
 ## Getting involved
 
